@@ -3,7 +3,7 @@
     "guid": "6bb00c9d-9031-496b-85f3-e8262c547f35",
     "name": "AutoCert",
     "overview": "Automatic HTTPS certificates with GoDaddy, Cloudflare, or DigitalOcean DNS verification.",
-    "description": "Obtain and renew Let's Encrypt certificates, generate password-protected PFX files, and update Jellyfin HTTPS settings. Supports GoDaddy API key/secret or PAT. Includes automatic five-day cleanup of replaced AutoCert certificates.",
+    "description": "Obtain and renew Let's Encrypt certificates, generate password-protected PFX files, and update Jellyfin HTTPS settings. Supports GoDaddy API key/secret or PAT. Includes automatic five-day cleanup of replaced AutoCert certificates. For Jellyfin 12.x (12.1 or later).",
     "owner": "aober420",
     "category": "General",
     "versions": [

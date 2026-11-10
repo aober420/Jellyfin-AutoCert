@@ -1,10 +1,10 @@
 ![AutoCert logo](assets/autocert-logo.png)
 
-# AutoCert for Jellyfin 12.1
+# AutoCert for Jellyfin 12.x
 
 AutoCert obtains Let's Encrypt certificates using DNS verification, packages the private key and chain into a password-protected PFX, and updates Jellyfin's HTTPS settings. Each server owner supplies their own domain and DNS credentials through the plugin's configuration page.
 
-**Version 1.0.3.0 — stable release.** Built for Jellyfin **12.1.0 / .NET 10**.
+**Version 1.0.3.0 — stable release.** Supports Jellyfin **12.1 and later compatible releases in the 12.x series**. Built against **Jellyfin 12.1.0 / .NET 10**.
 
 - Automatically issues and renews Let's Encrypt certificates using DNS verification.
 - Creates password-protected PFX files and updates Jellyfin's certificate path, password, and HTTPS setting.
